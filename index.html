@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Be — онбординг Biometric.Vision</title>
+  <link rel="stylesheet" href="onboarding-cjm.css">
+</head>
+<body>
+  <div class="story-toolbar">
+    <span class="story-toolbar__title"><span class="badge badge--tobe">To-Be</span> Целевой онбординг (короче, с финалом)</span>
+    <div class="story-toolbar__actions">
+      <a href="index.html" class="btn hide-in-shot">← Реестр</a>
+      <a href="asis-real.html" class="btn hide-in-shot">As-Is REAL</a>
+      <span class="story-counter" id="screen-counter">1 / 14</span>
+      <button type="button" class="btn" id="btn-prev">←</button>
+      <button type="button" class="btn" id="btn-next">→</button>
+      <button type="button" class="btn btn--primary" id="btn-screenshot-mode">Режим скриншота</button>
+    </div>
+  </div>
+
+  <div class="storyboard">
+
+    <article class="screen-card is-visible" id="TB-01">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">01</div>
+        <div>
+          <h2 class="screen-card__title">Лендинг + превью «3 шага после регистрации»</h2>
+          <p class="screen-card__id">TB-01</p>
+        </div>
+        <div class="screen-card__tags"><span class="badge badge--tobe">to-be</span></div>
+      </div>
+      <div class="screen-card__note screen-card__note--compare"><strong>As-Is сейчас:</strong> На лендинге не видно, что будет после регистрации.</div>
+      <div class="screen-card__note screen-card__note--tobe"><strong>To-Be:</strong> До клика видно 3 шага — без обещания «один стек для всех». Стек клиент собирает сам в кабинете.</div>
+      <div class="screen-card__action">Действие: <em>«Начать бесплатно»</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-landing">
+          <div class="wf-landing__header">
+            <span class="wf-logo">Biometric.Vision</span>
+            <span class="wf-btn">Начать бесплатно</span>
+          </div>
+          <div class="wf-landing__hero">
+            <div>
+              <h2>Соберите свой стек верификации</h2>
+              <p>Liveness, OCR, Face Match, AML — подключайте только то, что нужно вашему бизнесу.</p>
+              <p style="font-size:10px;color:var(--text-muted);margin:8px 0 12px"><strong>После регистрации:</strong><br>
+              1. Аккаунт и кабинет<br>
+              2. Выбор модулей под ваш кейс<br>
+              3. Тест в sandbox</p>
+              <span class="wf-btn">Начать бесплатно</span>
+            </div>
+            <div class="wf-hero-visual" style="background:var(--yellow-soft);border:1px solid var(--yellow-line)">
+              <strong style="color:var(--ink)">Примеры стеков</strong><br>
+              🏦 Банк: Liveness + OCR + AML<br>
+              🎰 iGaming: Liveness + Face Match<br>
+              🚗 Шеринг: OCR прав
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-02">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">02</div>
+        <div>
+          <h2 class="screen-card__title">Регистрация — email + роль</h2>
+          <p class="screen-card__id">TB-02</p>
+        </div>
+      </div>
+      <div class="screen-card__note screen-card__note--tobe"><strong>Улучшение:</strong> Выбор трека сразу — dev или no-code.</div>
+      <div class="screen-card__action">Действие: <em>Email + роль → Далее</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-register">
+          <div class="wf-register__box" style="max-width:360px">
+            <h3>Создайте аккаунт</h3>
+            <div class="wf-progress"><span class="is-current"></span><span></span><span></span></div>
+            <div class="wf-input wf-input--filled">client@fintech.kz</div>
+            <div class="wf-role-cards">
+              <div class="wf-role-card is-selected">👩‍💻<br><strong>Разработчик</strong><br><span style="font-size:9px;color:#64748b">API, SDK</span></div>
+              <div class="wf-role-card">📋<br><strong>Без кода</strong><br><span style="font-size:9px;color:#64748b">Flow в кабинете</span></div>
+            </div>
+            <div class="wf-submit wf-submit--active">Далее</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-03">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">03</div>
+        <div>
+          <h2 class="screen-card__title">Регистрация — компания + индустрия</h2>
+          <p class="screen-card__id">TB-03</p>
+        </div>
+      </div>
+      <div class="screen-card__note screen-card__note--tobe"><strong>Улучшение:</strong> Индустрия → готовый шаблон workflow на шаге 7.</div>
+      <div class="screen-card__action">Действие: <em>Компания + iGaming → Создать аккаунт</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-register">
+          <div class="wf-register__box">
+            <h3>О вашем бизнесе</h3>
+            <div class="wf-progress"><span class="is-done"></span><span class="is-current"></span><span></span></div>
+            <div class="wf-input wf-input--filled">Taj Finance Ltd</div>
+            <div class="wf-input wf-input--filled">Индустрия: iGaming / Гемблинг</div>
+            <div class="wf-submit wf-submit--active">Создать аккаунт</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-04">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">04</div>
+        <div>
+          <h2 class="screen-card__title">Сразу новый кабинет (без старой панели)</h2>
+          <p class="screen-card__id">TB-04 · next.cabinet.biometric.vision</p>
+        </div>
+      </div>
+      <div class="screen-card__note screen-card__note--tobe"><strong>Улучшение:</strong> Убрать шаг AS-09. Редирект сразу после login/register.</div>
+      <div class="screen-card__action">Действие: <em>Автовход после подтверждения email</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-admin">
+          <div class="wf-admin__sidebar">
+            <div class="wf-admin__logo">BIOMETRIC</div>
+            <div class="wf-admin__nav-label">Общие</div>
+            <div class="wf-admin__nav-item">▣ Главная</div>
+            <div class="wf-admin__nav-item is-active">▣ Рабочие процессы</div>
+          </div>
+          <div class="wf-admin__main">
+            <div class="wf-admin__topbar">
+              <span></span>
+              <div class="wf-admin__topbar-actions">
+                <span style="font-size:9px;color:#64748b">Старой панели нет</span>
+              </div>
+            </div>
+            <div class="wf-admin__content wf-empty">
+              <div class="wf-empty__icon">👋</div>
+              <p><strong>Добро пожаловать, Taj Finance</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-05">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">05</div>
+        <div>
+          <h2 class="screen-card__title">Welcome-modal + чеклист активации</h2>
+          <p class="screen-card__id">TB-05</p>
+        </div>
+      </div>
+      <div class="screen-card__action">Действие: <em>«Начать настройку»</em></div>
+      <div class="screen-card__frame wf-annotated">
+        <div class="wf-admin" style="grid-template-columns:200px 1fr;opacity:0.5;filter:blur(1px)">
+          <div class="wf-admin__sidebar"><div class="wf-admin__logo">BIOMETRIC</div></div>
+          <div class="wf-admin__main"></div>
+        </div>
+        <div class="wf-modal-overlay">
+          <div class="wf-modal">
+            <h4>Добро пожаловать в Biometric.Vision</h4>
+            <p>500 проверок в месяц бесплатно. Пройдите 3 шага — займёт ~15 минут.</p>
+            <ul class="wf-checklist" style="margin-bottom:16px">
+              <li><span class="wf-check wf-check--pending">1</span> Создайте процесс</li>
+              <li><span class="wf-check wf-check--pending">2</span> Пройдите тест</li>
+              <li><span class="wf-check wf-check--pending">3</span> Скопируйте API-ключ</li>
+            </ul>
+            <div class="wf-submit wf-submit--active">Начать настройку</div>
+          </div>
+        </div>
+        <span class="wf-callout wf-callout--green" style="bottom:12%;left:50%;transform:translateX(-50%)">Один obvious next step</span>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-06">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">06</div>
+        <div>
+          <h2 class="screen-card__title">Empty state — «Создайте первый процесс»</h2>
+          <p class="screen-card__id">TB-06</p>
+        </div>
+      </div>
+      <div class="screen-card__note screen-card__note--compare"><strong>As-Is сейчас:</strong> После входа — 696 чужих процессов, непонятно с чего начать.</div>
+      <div class="screen-card__note screen-card__note--tobe"><strong>To-Be:</strong> Пустой экран + одна кнопка «Создать первый процесс».</div>
+      <div class="screen-card__action">Действие: <em>«Создать первый процесс»</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-admin">
+          <div class="wf-admin__sidebar">
+            <div class="wf-admin__logo">BIOMETRIC</div>
+            <div class="wf-admin__nav-item is-active">▣ Рабочие процессы</div>
+          </div>
+          <div class="wf-admin__main">
+            <div class="wf-admin__content wf-empty">
+              <div class="wf-empty__icon">⚡</div>
+              <p><strong>Пока нет рабочих процессов</strong></p>
+              <p style="font-size:11px">Создайте первый — мы подставим шаблон под iGaming</p>
+              <span class="wf-pill wf-pill--primary wf-highlight" style="margin-top:12px;display:inline-block;padding:10px 20px">+ Создать первый процесс</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-07">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">07</div>
+        <div>
+          <h2 class="screen-card__title">Выбор шаблона по индустрии</h2>
+          <p class="screen-card__id">TB-07</p>
+        </div>
+      </div>
+      <div class="screen-card__action">Действие: <em>«iGaming — быстрый онбординг»</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-admin" style="grid-template-columns:1fr">
+          <div class="wf-admin__main">
+            <div class="wf-admin__content">
+              <h4>Выберите шаблон</h4>
+              <div class="wf-role-cards" style="grid-template-columns:repeat(3,1fr);margin-top:16px">
+                <div class="wf-role-card">🏦<br><strong>Банк</strong><br><span style="font-size:8px">Max security</span></div>
+                <div class="wf-role-card is-selected">🎰<br><strong>iGaming</strong><br><span style="font-size:8px">Passive liveness</span></div>
+                <div class="wf-role-card">🚗<br><strong>Шеринг</strong><br><span style="font-size:8px">Driver license</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-08">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">08</div>
+        <div>
+          <h2 class="screen-card__title">Конструктор с предзаполненным flow</h2>
+          <p class="screen-card__id">TB-08</p>
+        </div>
+      </div>
+      <div class="screen-card__note screen-card__note--tobe">Модули уже расставлены — можно сразу «Сохранить и тестировать».</div>
+      <div class="screen-card__action">Действие: <em>«Сохранить и тестировать»</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-admin" style="grid-template-columns:1fr">
+          <div class="wf-admin__main">
+            <div class="wf-admin__content">
+              <h4>Шаблон: iGaming KYC</h4>
+              <div class="wf-drop-zone wf-drop-zone--filled" style="min-height:80px;margin:12px 0">
+                <div class="wf-tech-item wf-tech-item--person" style="font-size:9px">Person (passive liveness)</div>
+                <div class="wf-tech-item wf-tech-item--doc" style="font-size:9px">Document OCR</div>
+                <div class="wf-tech-item wf-tech-item--aml" style="font-size:9px">AML</div>
+              </div>
+              <span class="wf-pill wf-pill--primary">Сохранить и тестировать</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-09">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">09</div>
+        <div>
+          <h2 class="screen-card__title">Тест + QR «проверь с телефона»</h2>
+          <p class="screen-card__id">TB-09</p>
+        </div>
+      </div>
+      <div class="screen-card__action">Действие: <em>Скан QR или «Открыть демо»</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-test-split" style="padding:24px;background:#fff;height:100%">
+          <div style="text-align:center">
+            <div style="width:100px;height:100px;background:#1e293b;border-radius:8px;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:9px">QR CODE</div>
+            <p style="font-size:10px;margin:0">Сканируйте с телефона</p>
+          </div>
+          <div class="wf-phone">
+            <div class="wf-phone__screen">Реалистичный UX<br>как у вашего клиента</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-10">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">10</div>
+        <div>
+          <h2 class="screen-card__title">Успех + «что дальше»</h2>
+          <p class="screen-card__id">TB-10</p>
+        </div>
+      </div>
+      <div class="screen-card__action">Действие: <em>Quick start cURL / Открыть docs</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-register" style="background:#f0fdf4">
+          <div class="wf-register__box" style="max-width:420px">
+            <h3 style="color:#166534">✓ Первая проверка пройдена</h3>
+            <p style="font-size:12px">Liveness · Document · Face Match — success</p>
+            <div style="background:#1e293b;color:#e2e8f0;padding:12px;border-radius:8px;font-size:9px;font-family:monospace;margin:12px 0">curl -X POST .../sessions</div>
+            <div style="display:flex;gap:8px">
+              <span class="wf-pill wf-pill--primary">Copy API key</span>
+              <span class="wf-pill">Документация</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-11">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">11</div>
+        <div>
+          <h2 class="screen-card__title">API-ключ на видном месте (dev)</h2>
+          <p class="screen-card__id">TB-11</p>
+        </div>
+      </div>
+      <div class="screen-card__action">Действие: <em>Copy in 1 click</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-admin" style="grid-template-columns:1fr">
+          <div class="wf-admin__main">
+            <div class="wf-admin__content">
+              <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:16px">
+                <p style="margin:0 0 8px;font-size:10px;font-weight:700">Sandbox API Key</p>
+                <code style="font-size:11px">sk_test_a1b2c3d4…</code>
+                <span class="wf-pill wf-pill--primary" style="margin-left:8px">Copy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-12">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">12</div>
+        <div>
+          <h2 class="screen-card__title">Виджет «500 из 500 бесплатных»</h2>
+          <p class="screen-card__id">TB-12</p>
+        </div>
+      </div>
+      <div class="screen-card__action">Действие: <em>Мониторит usage</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-admin" style="grid-template-columns:1fr">
+          <div class="wf-admin__main">
+            <div class="wf-admin__topbar">
+              <span class="wf-pill wf-pill--warn">🎁 12 / 500 проверок в этом месяце</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-13">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">13</div>
+        <div>
+          <h2 class="screen-card__title">Пригласить коллегу</h2>
+          <p class="screen-card__id">TB-13</p>
+        </div>
+      </div>
+      <div class="screen-card__note screen-card__note--tobe">Комплаенс или второй dev — до prod.</div>
+      <div class="screen-card__action">Действие: <em>Invite by email</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-register">
+          <div class="wf-register__box">
+            <h3>Пригласите команду</h3>
+            <div class="wf-input">compliance@company.com</div>
+            <div class="wf-submit wf-submit--active">Отправить приглашение</div>
+            <div class="wf-link"><a href="#">Пропустить</a></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="screen-card" id="TB-14">
+      <div class="screen-card__meta">
+        <div class="screen-card__step screen-card__step--tobe">14</div>
+        <div>
+          <h2 class="screen-card__title">Онбординг завершён ✓</h2>
+          <p class="screen-card__id">TB-14 · финальный экран</p>
+        </div>
+      </div>
+      <div class="screen-card__note screen-card__note--compare"><strong>As-Is сейчас:</strong> Нет экрана «Готово» — пользователь сам догадывается.</div>
+      <div class="screen-card__note screen-card__note--tobe"><strong>To-Be:</strong> Явный финал + кнопка «Перейти в production».</div>
+      <div class="screen-card__action">Действие: <em>«Перейти в production» / «Продолжить в sandbox»</em></div>
+      <div class="screen-card__frame">
+        <div class="wf-register" style="background:linear-gradient(135deg,#ecfdf5,#d1fae5)">
+          <div class="wf-register__box" style="max-width:440px;text-align:center">
+            <div style="font-size:48px">🎉</div>
+            <h3>Онбординг завершён</h3>
+            <ul class="wf-checklist" style="text-align:left;margin:16px 0">
+              <li><span class="wf-check">✓</span> Процесс создан</li>
+              <li><span class="wf-check">✓</span> Тест пройден</li>
+              <li><span class="wf-check">✓</span> API-ключ скопирован</li>
+            </ul>
+            <div class="wf-submit wf-submit--active">Перейти в production</div>
+            <div class="wf-link">или <a href="#">остаться в sandbox</a></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <script src="onboarding-cjm.js"></script>
+</body>
+</html>
